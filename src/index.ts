@@ -110,6 +110,15 @@ export type {
 export { InvalidTransitionError } from "./types.js";
 
 // ---------------------------------------------------------------------------
+// New features (Issue #129, #128, #123, #121)
+// ---------------------------------------------------------------------------
+
+export { PaymentRouter, createPaymentRouter } from "./paymentRouter.js";
+export { SyncManager } from "./syncManager.js";
+export { chunkPayment } from "./paymentChunker.js";
+export { InvoiceStateBroadcaster } from "./broadcaster.js";
+
+// ---------------------------------------------------------------------------
 // Lazy factories for heavy modules
 // ---------------------------------------------------------------------------
 

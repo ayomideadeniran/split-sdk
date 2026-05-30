@@ -316,6 +316,32 @@ export interface PaymentProof {
   proofHash: string;
 }
 
+/**
+ * Represents a payment route with estimated metrics.
+ */
+export interface PaymentRoute {
+  /** Array of ledger paths representing the route. */
+  path: string[];
+  /** Estimated fee in stroops. */
+  estimatedFee: bigint;
+  /** Estimated time in milliseconds. */
+  estimatedTime: number;
+  /** Confidence score (0.0-1.0) in the route's viability. */
+  confidence: number;
+}
+
+/**
+ * Result of a payment chunk operation.
+ */
+export interface ChunkResult {
+  /** Index of this chunk (0-based). */
+  chunkIndex: number;
+  /** Amount paid in this chunk. */
+  amount: bigint;
+  /** Transaction hash for this chunk. */
+  txHash: string;
+}
+
 /** Result of resolving a batch of invoices. */
 export interface BatchResolveResult {
   invoiceId: string;
